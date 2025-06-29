@@ -3,16 +3,14 @@
 [ashishup1999@gmail.com](ashishup1999@gmail.com) | [8840530175]( 8840530175) | [Linkedin](https://www.linkedin.com/in/ashish-u-338989128/) | [Protfolio](https://portfolio-v2-nine-chi.vercel.app/about) | [Leetcode](https://leetcode.com/ashishup1999/)
 
 ## Summary 📝
-### I am presently employed as a software developer in a fintech company, with more than 2 years of experience in industrial environments. My expertise lies in Full stack web development, encompassing Frontend, Backend and Devops.
+#### Full-stack Software Engineer with over 3 years of experience designing and deploying scalable, high-performance web applications using React.js, TypeScript, Next.js, Node.js, and Golang. Proven expertise in driving digital transformation in banking through microservices, cloud architecture, and DevOps automation. Proficient in backend integration, CI/CD pipelines, and AI-driven tooling. Strong problem-solver with 550+ algorithmic solutions on LeetCode, GFG, and HackerRank. Passionate about system design, developer productivity, and cross-functional collaboration in Agile en-
+vironments.
 
 
 ## Technical Skills 🌟
 
 <span > 
   <img src="https://github.com/ashishup1999/ashishup1999/blob/main/skills/js.svg" alt="JS" style="height:50px;width:auto;"/>
-
-
-  
   <img src="https://github.com/ashishup1999/ashishup1999/blob/main/skills/ts.svg" alt="TS" style="height:50px;width:auto;"/>
   <img src="https://github.com/ashishup1999/ashishup1999/blob/main/skills/react.svg" alt="React" style="height:50px;width:auto;"/>
   <img src="https://github.com/ashishup1999/ashishup1999/blob/main/skills/next.svg" alt="NextJs" style="height:50px;width:auto;"/>
@@ -30,31 +28,29 @@
 
 ## Experience 💼
 
-### Software Development Engineer - IDFC FIRST BANK Ltd. | May 2023 - Present  
-  - Spearheaded the transformation of the bank's NRI Savings Account onboarding journey from manual
-    pen-and-paper processes to a fully digital platform, featuring a robust and user-friendly UI. Achieved an impressive
-    80% reduction in account opening time.
-  - Implemented key features including automatic data retrieval from existing sources and seamless document
-    upload to AWS with automatic rollback in case of failure. These enhancements significantly improved user
-    experience and contributed to a remarkable 200% increase in the bank's NRI user base.
-  - Currently driving the implementation of a video-based verification system for NRI customer account openings,
-    aimed at further reducing account opening time by 20%.
-  - Concurrently optimized the other existing account opening journeys codebase, resulting in a 10% increase in
-    platform’s performance.
-
-### Application Engineer - IDFC FIRST BANK Ltd. | July 2022 - May 2023
-  - Contributed to the development of a Go-based communication platform. This platform facilitated the
-    transmission of messages from banks to users through various channels including SMS, email, and WhatsApp.
-    Enhancing system throughput by 8%..
-  - Built robust communication systems and ensured seamless delivery across multiple channels. This initiative
-    resulted in a significant increase in message delivery efficiency, with a measurable impact on user engagement
-    and satisfaction. Which led to a significant rise of 2 times of the bank wide customer base
+### Full-Stack Developer - IDFC FIRST BANK Ltd. | July 2022 - Present  
+  - Designed and maintained five user account onboarding platforms (NRI, Resident, Corporate, Fastag, Staff ), serving
+10K+ daily users via Akamai CDN, improving availability by 30% and reducing latency by 25%.
+  - Led end-to-end development of a React-based NRI onboarding platform, cutting account creation time by 80% through
+optimized UI workflows and RESTful APIs.
+  - Integrated secure authentication modules (Video KYC, LDAP, FingerprintJS) and streamlined RM-assisted workflows
+for 5K+ enterprise clients, enhancing onboarding efficiency by 40%.
+  - Developed a FlutterFlow-based Resident-to-NRI conversion app, integrated with React via a custom bridge in a monorepo,
+reducing migration time by 50%.
+  - Hardened APIs with AES encryption and anti-DDoS protections, achieving 99.9% system reliability under high load.
+  - Reduced bugs by 80% using modular patterns, Jest unit tests, and ESLint; improved performance by 60% with lazy
+loading, Lighthouse optimizations, and Gzip compression.
 
 ### Software Engineer Intern - PERSISTENT SYSTEMS | January 2022 - May 2022
-  - Contributed to the implementation of an application using ReactJs, enhancing overall performance and usability
-    within an Agile development methodology by 15%.
-  - The approach not only improved team collaboration but also led to a reduction in the Development Life Cycle time
-    by 50%.
+  - Enhanced performance of a Node.js-based enterprise application by 15% through advanced state management and
+component optimization in Agile sprints.
+
+### Research Intern (NLP) - IIIT-DM | June 2021 – October 2021
+  - Built a grammar correction tool using Python and NLTK with 90%+ precision; co-authored a paper on rule-based
+NLP published in a peer-reviewed journal.
+  - Engineered a verb correction module with 94% accuracy, tailored for academic writing, improving text clarity for
+1K+ users.
+
 
 ## Projects 🚀
 
@@ -75,7 +71,10 @@
   - Engineered an authentication system with a password retrieval mechanism based on OTP, enhancing security and
   reducing login issues by 25%.
 
-## Education 🎓
-
+## Education/ Certifications 🎓
 Bachelor of Technology Computer Science and Engineering, JABALPUR ENGINEERING COLLEGE, July 2018 - July 2022
+- Relevant Coursework: Data Structures, Algorithms, Software Architecture, Artificial Intelligence
+- Deep Learning Specialization – Coursera (Andrew Ng) [Credential](https://www.coursera.org/account/accomplishments/specialization/JMDLUC7L2GGC)
+
+
 
