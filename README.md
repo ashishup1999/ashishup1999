@@ -3,8 +3,7 @@
 [ashishup1999@gmail.com](ashishup1999@gmail.com) | [8840530175]( 8840530175) | [Linkedin](https://www.linkedin.com/in/ashish-u-338989128/) | [Protfolio](https://portfolio-v2-nine-chi.vercel.app/about) | [Leetcode](https://leetcode.com/ashishup1999/)
 
 ## Summary 📝
-#### Full-stack Software Engineer with over 3 years of experience designing and deploying scalable, high-performance web applications using React.js, TypeScript, Next.js, Node.js, and Golang. Proven expertise in driving digital transformation in banking through microservices, cloud architecture, and DevOps automation. Proficient in backend integration, CI/CD pipelines, and AI-driven tooling. Strong problem-solver with 550+ algorithmic solutions on LeetCode, GFG, and HackerRank. Passionate about system design, developer productivity, and cross-functional collaboration in Agile en-
-vironments.
+#### Full-stack Software Engineer with over 3 years of experience developing scalable, high-performance web applications using React.js, TypeScript, Next.js, NodeJs and Golang. Demonstrated success in delivering digital transformation in banking domains. Strong analytical thinker with 550+ algorithmic problems solved across LeetCode, GFG, and HackerRank. Actively working on system design, developer experience, and cross-functional collaboration.
 
 
 ## Technical Skills 🌟
@@ -28,28 +27,21 @@ vironments.
 
 ## Experience 💼
 
-### Full-Stack Developer - IDFC FIRST BANK Ltd. | July 2022 - Present  
-  - Designed and maintained five user account onboarding platforms (NRI, Resident, Corporate, Fastag, Staff ), serving
-10K+ daily users via Akamai CDN, improving availability by 30% and reducing latency by 25%.
-  - Led end-to-end development of a React-based NRI onboarding platform, cutting account creation time by 80% through
-optimized UI workflows and RESTful APIs.
-  - Integrated secure authentication modules (Video KYC, LDAP, FingerprintJS) and streamlined RM-assisted workflows
-for 5K+ enterprise clients, enhancing onboarding efficiency by 40%.
-  - Developed a FlutterFlow-based Resident-to-NRI conversion app, integrated with React via a custom bridge in a monorepo,
-reducing migration time by 50%.
-  - Hardened APIs with AES encryption and anti-DDoS protections, achieving 99.9% system reliability under high load.
-  - Reduced bugs by 80% using modular patterns, Jest unit tests, and ESLint; improved performance by 60% with lazy
-loading, Lighthouse optimizations, and Gzip compression.
+### Developer - IDFC FIRST BANK Ltd. | July 2022 - Present  
+  - Developed and maintained five user’s accounts onboarding portals (NRI, Resident, Corporate, Fastag, Staff), Adding
+10K+ daily users via Akamai CDN, enhancing availability and response time.
+  - Led the end-to-end development of a React-based NRI onboarding platform, reducing account creation time by 80% through modern UI and optimized APIs.
+  - Integrated secure authentication modules (Video KYC, LDAP, FingerprintJS); enabled RM-assisted workflows for en- terprise clients.
+  - Created a FlutterFlow app for seamless Resident-to-NRI migration; orchestrated communication between React and Flutter within a monorepo structure.
+  - Secured APIs with robust encryption and mitigation techniques, shielding against DDoS and automation attacks.
+  - Enhanced code quality by reducing bugs 80% using Jest and ESLint; accelerated performance by 60% with lazy loading, Lighthouse tuning, and Gzip.
 
 ### Software Engineer Intern - PERSISTENT SYSTEMS | January 2022 - May 2022
-  - Enhanced performance of a Node.js-based enterprise application by 15% through advanced state management and
-component optimization in Agile sprints.
+  - Boosted performance of a Node.js-based enterprise platform by 15% through improved state handling and component optimization in Agile delivery cycles.
 
 ### Research Intern (NLP) - IIIT-DM | June 2021 – October 2021
-  - Built a grammar correction tool using Python and NLTK with 90%+ precision; co-authored a paper on rule-based
-NLP published in a peer-reviewed journal.
-  - Engineered a verb correction module with 94% accuracy, tailored for academic writing, improving text clarity for
-1K+ users.
+  - Engineered a grammar correction tool using Python and NLTK with 90%+ precision; co-authored a paper on rule-based NLP techniques.
+  - Built a high-accuracy verb correction module (94%) customizeded for academic writing enhancements.
 
 
 ## Projects 🚀
